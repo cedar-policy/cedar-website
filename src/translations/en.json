@@ -186,6 +186,10 @@
             "contribute": {
                 "text":"Contribute to GitHub",
                 "note":"Title text encouraging the user to contribute to github"
+            },
+            "mailingList": {
+                "text":"Join the mailing list",
+                "note":"Title text encouraging the user to join the cedar-policy-general mailing list"
             }
         },
         "callToAction":{
