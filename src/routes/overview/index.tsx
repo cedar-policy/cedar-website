@@ -55,20 +55,20 @@ export default function Overview() {
                 <Box padding={{ horizontal: 'xxl', vertical: 's' }}>
                     <span className="announcement-text">
                         <b>
-                            <CedarIntl id="overview.announcement.date" defaultMessage="October 17, 2026:" />
+                            <CedarIntl id="overview.announcement.date" defaultMessage="December 17, 2026:" />
                         </b>
                         &nbsp;
                         <CedarIntl
                             id="overview.announcement.body"
                             defaultMessage={
-                                'Cedar 4.15 is now released, stabilizing the variadic isInRange operator (RFC99).'
+                                'Cedar 4.16 is now released, with various fixes and performance improvements.'
                             }
                         />
                         &nbsp;
                         <a
                             target={'_blank'}
                             rel="noopener noreferrer"
-                            href="https://github.com/cedar-policy/cedar/releases/tag/v4.15.0"
+                            href="https://github.com/cedar-policy/cedar/releases/tag/v4.16.0"
                         >
                             <CedarIntl
                                 id="overview.announcement.learnMore"
