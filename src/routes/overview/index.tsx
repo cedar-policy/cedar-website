@@ -263,6 +263,14 @@ export default function Overview() {
                                     <CedarIntl id="overview.getInvolved.contribute" defaultMessage="Contribute" />
                                 </Link>
                             </p>
+                            <p>
+                                <Link href={'https://lists.cncf.io/g/cedar-policy-general'} external>
+                                    <CedarIntl
+                                        id="overview.getInvolved.mailingList"
+                                        defaultMessage="Join the mailing list"
+                                    />
+                                </Link>
+                            </p>
                         </div>
                     </SpaceBetween>
                     <div className={'cncf-badge'}>
