@@ -26,7 +26,7 @@ const LINKS: CommunityLink[] = [
         bodyId: 'community.slack.body',
         bodyDefault:
             'Ask questions, share what you are building, and talk to the maintainers in the #cedar-general channel on the CNCF Slack.',
-        href: 'https://cloud-native.slack.com/archives/C0AQXC9M4G1',
+        href: 'https://slack.cncf.io',
         ctaId: 'community.slack.cta',
         ctaDefault: 'Join Slack',
         iconSrc: '/img/logos/slack.svg',
