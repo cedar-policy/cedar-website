@@ -254,8 +254,8 @@ export default function Overview() {
                                 <CedarIntl id="overview.getInvolved.title" defaultMessage="Get Involved" />
                             </h2>
                             <p>
-                                <Link href={'https://cloud-native.slack.com/archives/C0AQXC9M4G1'} external>
-                                    <CedarIntl id="overview.getInvolved.joinSlack" defaultMessage="Join Slack" />
+                                <Link href={'https://slack.cncf.io'} external>
+                                    <CedarIntl id="overview.getInvolved.joinSlack" defaultMessage="Join us in #cedar-general on the CNCF Slack" />
                                 </Link>
                             </p>
                             <p>

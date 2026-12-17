@@ -1,6 +1,6 @@
 # A Quick Guide To Partial Evaluation 
 
-If you'd like to chat further about any of the features described in this post, join us in the [Cedar Slack channel](https://cloud-native.slack.com/archives/C0AQXC9M4G1).
+If you'd like to chat further about any of the features described in this post, join us in the #cedar-general channel on the [CNCF Slack](https://slack.cncf.io).
 
 ## Enabling partial evaluation
 

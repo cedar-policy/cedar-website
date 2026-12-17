@@ -180,7 +180,7 @@
                 "note": "Title text for the get involved section"
             },
             "joinSlack": {
-                "text": "Join us on Slack",
+                "text": "Join us in #cedar-general on the CNCF Slack",
                 "note": "Title text encouraging the user to join us on slack"
             },
             "contribute": {
