@@ -64,7 +64,7 @@
     "copy-webpack-plugin": "^14.0.0",
     "cross-fetch": "^4.0.0",
     "css-loader": "^5.2.7",
-    "cypress": "^15.16.0",
+    "cypress": "^16.6.0",
     "eslint": "^9.39.4",
     "eslint-plugin-compat": "^7.0.1",
     "eslint-plugin-import": "^2.32.0",
