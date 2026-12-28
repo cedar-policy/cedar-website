@@ -1,5 +1,10 @@
 [
   {
+    "route": "/blog/agent-prompt",
+    "title": "Coding agent prompt:  for a cedar authorization model for your application",
+    "summary": "Let your coding agent do the heavy lifting to design a cedar authorization model for your application. Use the prompt in this blog with Claude, Codex, or Grok Build to guide you through capturing your requirements, generating a cedar schema, cedar policy templates, and cedar policies. As always, proceed with caution, AI can make mistakes, so check its work - but it can also get you over the hump of learning the semantics and syntax of a new language and the design patterns that get you started. Let us know how you got on. Post a response to https://www.reddit.com/r/AIcodingProfessionals/comments/1ys8d8f/prompt_driven_cedar_authorization_model_design/ or https://news.ycombinator.com/item?id=51031247"
+  },  
+  {
     "route": "/blog/tpe",
     "title": "Type-Aware Partial Evaluation of Cedar Policies",
     "summary": "Cedar 4.6.0 brings a new capability called Type-Aware Partial Evaluation (TPE). TPE simplifies Cedar policies by incorporating known information about authorization inputs upfront. When you need to run many authorization checks that share common elements, like checking different permissions for the same user, TPE speeds up processing. Instead of evaluating the full policy set each time, it creates streamlined \"residual policies\" that  incorporate the known information. This optimization is particularly useful in scenarios like determining all resources a specific user can access, or all principals who can access a specific resource."

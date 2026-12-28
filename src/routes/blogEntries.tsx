@@ -1,5 +1,9 @@
 import React from 'react';
 
+export const BlogEntry_AgentPrompt = {
+    slug: 'agent-prompt',
+    lazyImport: React.lazy(() => import('./blog/agent-prompt')),
+};
 export const BlogEntry_compression = {
     slug: 'compression',
     lazyImport: React.lazy(() => import('./blog/compression')),
